@@ -7,6 +7,6 @@
 http://tech-algorithm.com/articles/dijkstra-algorithm/
 
 ##CCC Problems
-[2015 - S4_2](https://github.com/johnafish/CCC-Solutions/2015/Senior/S4_2.py)
+[2015 - S4_2](https://github.com/johnafish/CCC-Solutions/blob/master/2015/Senior/S4_2.py)
 
-[2009 - S4_2](https://github.com/johnafish/CCC-Solutions/2014/Senior/S4_2.py)
+[2009 - S4_2](https://github.com/johnafish/CCC-Solutions/blob/master/2009/Senior/S4_2.py)
